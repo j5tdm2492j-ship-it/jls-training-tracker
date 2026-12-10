@@ -1,0 +1,22 @@
+# JLS Training Tracker – iPhone-Web-App
+
+## Inhalt
+- `index.html`: Trainings-App
+- `manifest.webmanifest`: App-Name, Darstellung und Icons
+- `service-worker.js`: Offline-Caching
+- `icons/`: App-Icons
+
+## Installation auf dem iPhone
+Die Dateien müssen zuerst auf einer HTTPS-Adresse veröffentlicht werden. Eine ZIP-Datei allein lässt sich auf dem iPhone nicht als Home-Bildschirm-App installieren.
+
+1. Den kompletten Ordner auf einen HTTPS-Webhost hochladen (z. B. GitHub Pages oder Netlify).
+2. Die veröffentlichte Adresse in **Safari** auf dem iPhone öffnen.
+3. Auf **Teilen** tippen.
+4. **Zum Home-Bildschirm** wählen und hinzufügen.
+5. Die App anschließend über das JLS-Symbol starten.
+
+## Datenspeicherung
+Trainingsdaten werden lokal im Browser/App-Speicher auf diesem iPhone gespeichert. Sie werden nicht automatisch in einer Cloud synchronisiert. Browserdaten nicht löschen und regelmäßig in der App unter „Historie“ ein JSON-Backup exportieren.
+
+## Hinweis
+Die PWA kann nach dem ersten erfolgreichen Laden offline geöffnet werden. Für die erstmalige Installation und Updates ist eine HTTPS-Verbindung erforderlich.
